@@ -1,0 +1,15 @@
+# Strategy parameters
+ma_cross:
+  short_window: 5
+  long_window: 20
+
+rsi:
+  period: 14
+  overbought: 70
+  oversold: 30
+
+composite:
+  weights:
+    ma_cross: 0.6
+    rsi: 0.4
+  threshold: 0.5   # minimum confidence to generate BUY/SELL
