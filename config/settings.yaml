@@ -1,0 +1,32 @@
+# General settings
+database:
+  path: data/fogpredict.db
+
+logging:
+  level: INFO
+  file: logs/fogpredict.log
+
+scheduler:
+  timezone: Asia/Seoul
+  # Pre-market data refresh
+  data_refresh_hour: 8
+  data_refresh_minute: 30
+  # Trading interval (seconds) during market hours 09:00-15:30
+  trade_interval_seconds: 60
+  # End-of-day snapshot
+  eod_hour: 16
+  eod_minute: 0
+
+market:
+  open_hour: 9
+  open_minute: 0
+  close_hour: 15
+  close_minute: 30
+
+# Default watchlist (ticker codes)
+tickers:
+  - "005930"   # Samsung Electronics
+  - "000660"   # SK Hynix
+  - "035420"   # NAVER
+  - "035720"   # Kakao
+  - "051910"   # LG Chem
